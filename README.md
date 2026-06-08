@@ -1,0 +1,1 @@
+# Design-and-simulation-of-practical-operational-amplifier-Op-Amp-circuits
